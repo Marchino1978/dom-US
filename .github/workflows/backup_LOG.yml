@@ -3,6 +3,8 @@ name: backup_LOG
 on:
   schedule:
     - cron: '11 4 1 * *'
+    - cron: '11 6 1 * *'
+    - cron: '11 8 1 * *'
   workflow_dispatch:
 
 jobs:
