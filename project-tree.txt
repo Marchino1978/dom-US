@@ -4,11 +4,12 @@
 │   ├── backup_LOG_2026_08.sql
 │   ├── backup_LOG_2026_09.sql
 │   ├── backup_LOG_2026_10.sql
+│   ├── backup_LOG_2026_11.sql
 │   └── README.md
 ├── backup_SQL/
-│   ├── backup_supabase_2026_10_26.sql
-│   ├── backup_supabase_2026_11_02.sql
-│   ├── backup_supabase_2026_11_09.sql
+│   ├── backup_supabase_2026_11_16.sql
+│   ├── backup_supabase_2026_11_23.sql
+│   ├── backup_supabase_2026_11_30.sql
 │   └── README.md
 ├── data/
 │   ├── README.md
@@ -19,7 +20,9 @@
 │   ├── report_2026_09.csv
 │   ├── report_2026_09.png
 │   ├── report_2026_10.csv
-│   └── report_2026_10.png
+│   ├── report_2026_10.png
+│   ├── report_2026_11.csv
+│   └── report_2026_11.png
 ├── diagrams/
 │   ├── lcd.txt
 │   ├── led.txt
@@ -121,7 +124,7 @@
 │   ├── monthly_report_table.png
 │   ├── README.md
 │   ├── sensor.jpeg
-│   ├── _splash_.png
+│   ├── -splash-.png
 │   ├── splash.png
 │   ├── sql-LOG.png
 │   ├── stl.png
@@ -159,6 +162,6 @@
 ├── README.md
 └── robots.txt
 
-25 directories, 134 files
+25 directories, 137 files
 
 *** NOTE: some local files shown in this tree have been intentionally omitted from the repository ***
